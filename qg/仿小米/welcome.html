@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎</title>
+  <!-- 引用仿小米的样式资源 -->
+  <link rel="stylesheet" href="./font_7hk7kb7x84q/iconfont.css">
+  <link rel="stylesheet" href="./font_9eafhmjb47/iconfont.css">
+  <link rel="stylesheet" href="./font_xnlkx30qxp/iconfont.css">
+  <link rel="stylesheet" href="./mi.css">
+  <style>
+    /* 欢迎页专用样式 */
+    .welcome-container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .welcome-content {
+      max-width: 800px;
+      width: 100%;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .welcome-title {
+      font-size: 48px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    
+    .welcome-subtitle {
+      font-size: 24px;
+      color: #666;
+      margin-bottom: 30px;
+      font-weight: 300;
+    }
+    
+    .welcome-intro {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+    
+    .welcome-btn {
+      display: inline-block;
+      padding: 16px 48px;
+      background: #FF6700;
+      color: white;
+      font-size: 18px;
+      font-weight: 500;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+    
+    .welcome-btn:hover {
+      background: #E55A00;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(255, 103, 0, 0.3);
+    }
+    
+    /* 响应式设计 */
+    @media (max-width: 768px) {
+      .welcome-title {
+        font-size: 36px;
+      }
+      
+      .welcome-subtitle {
+        font-size: 20px;
+      }
+      
+      .welcome-content {
+        padding: 30px 20px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .welcome-title {
+        font-size: 28px;
+      }
+      
+      .welcome-subtitle {
+        font-size: 18px;
+      }
+      
+      .welcome-btn {
+        padding: 14px 36px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-container">
+    <div class="welcome-content">
+      <h1 class="welcome-title">欢迎来到我们的平台</h1>
+      <h2 class="welcome-subtitle">探索无限可能</h2>
+      <p class="welcome-intro">
+        我们致力于为您提供卓越的产品体验和创新的服务。在这里，您可以发现更多精彩，开启属于您的数字旅程。
+      </p>
+      <a href="#" class="welcome-btn">开始体验</a>
+    </div>
+  </div>
+</body>
+</html>
